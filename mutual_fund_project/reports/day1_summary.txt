@@ -1,0 +1,15 @@
+Data Quality Summary:
+
+1. Multiple datasets successfully loaded from data->raw directory.
+
+2.Missing values were observed in NAV and transcation datasets.
+
+3.Some column have incorrect data types (dates are stored as objects).
+
+4.Duplicate records detected in a few datasets.
+
+5.AMFI code validation shows mismatches between fund_master and nav_history.
+
+Conclusions:
+
+Data requires preprocessing including cleaning,transformation, and validation before analysis.
